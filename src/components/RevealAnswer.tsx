@@ -3,7 +3,7 @@ import { Button } from "react-bootstrap";
 
 export function RevealAnswer(): React.JSX.Element {
     const [answerVisible, setanswerVisible] = useState<boolean>(false);
-    const [answerHintVisible, setanswerHintVisible] = useState<boolean>(false);
+    const [answerHintVisible] = useState<boolean>(false);
 
     function toggleVisibility() {
         if (answerVisible) {
